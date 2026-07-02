@@ -1,0 +1,10 @@
+name: chr22_snakemake_env
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.12
+  - snakemake=9.23.0
+  - graphviz
+  - mamba
